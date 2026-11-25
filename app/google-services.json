@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768391998188",
+    "project_id": "desafio-4-e7675",
+    "storage_bucket": "desafio-4-e7675.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768391998188:android:0083d78f227a01957793c9",
+        "android_client_info": {
+          "package_name": "com.example.desafio4notificaespushcompayloadspersonalizados"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwh7ZLKDLS6yxlG_yZvFcKEc6Ci8lSCiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
